@@ -1,0 +1,74 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root,
+[data-theme='dark'] {
+  --bg: #0b0e14;
+  --bg-secondary: #111622;
+  --card: #171e2e;
+  --border: #263147;
+  --fg: #e6edf7;
+  --muted: #8b9bb4;
+  --accent: #00d4aa;
+  --accent-dim: rgba(0, 212, 170, 0.14);
+  --error: #ff5470;
+  --warning: #ffb020;
+  --success: #00d4aa;
+  --info: #38bdf8;
+  --grid-minor: rgba(148, 163, 184, 0.08);
+  --grid-major: rgba(148, 163, 184, 0.16);
+}
+
+[data-theme='light'] {
+  --bg: #f1f5f9;
+  --bg-secondary: #ffffff;
+  --card: #f8fafc;
+  --border: #cbd5e1;
+  --fg: #0f172a;
+  --muted: #64748b;
+  --accent: #0284c7;
+  --accent-dim: rgba(2, 132, 199, 0.12);
+  --error: #dc2626;
+  --warning: #d97706;
+  --success: #059669;
+  --info: #0284c7;
+  --grid-minor: rgba(15, 23, 42, 0.06);
+  --grid-major: rgba(15, 23, 42, 0.13);
+}
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+
+  html,
+  body,
+  #root {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    font-family: 'Inter', 'Segoe UI', system-ui, sans-serif;
+    background: var(--bg);
+    color: var(--fg);
+  }
+
+  /* Custom thin scrollbars for engineering workspace */
+  ::-webkit-scrollbar {
+    width: 7px;
+    height: 7px;
+  }
+  ::-webkit-scrollbar-track {
+    background: var(--bg-secondary);
+  }
+  ::-webkit-scrollbar-thumb {
+    background: var(--border);
+    border-radius: 4px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: var(--muted);
+  }
+}

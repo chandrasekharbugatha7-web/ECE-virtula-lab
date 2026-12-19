@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.claude/
+.env
+.env.local
+*.log
+.DS_Store
+Thumbs.db
+
+# Unrelated / legacy static files
+dr-vrni-medical-collage.html
+install.ps1
+scripts.js
+script.js
+styles.css
+CLAUDE.md
